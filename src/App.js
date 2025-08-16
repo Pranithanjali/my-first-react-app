@@ -63,19 +63,18 @@ function App() {
   };
   return (
     <>
-    <Router>
+    {/*<Router>*/}
     <Navbar title="TextUtils" mode={mode} toggleMode={toggleMode} toggleGreenMode={toggleGreenMode}  toggleRedMode={ toggleRedMode}/>
     <Alert alert={alert}/>
     <div className="container mt-3">
-      <Routes>
+      {/*<Routes>
           <Route exact path="/about" element={<About />}/>
           <Route  exact path="/"element={<Textform showAlert={showAlert} heading= "Enter the text" mode={mode}/>}/>
-      </Routes>
+      </Routes>*/}
+      <Textform showAlert={showAlert} heading= "Enter the text" mode={mode}/>
         </div>
-    </Router>
-   {/*<Routes>
-          <Route exact path="/about" element={<About />}/>
-          <Routes  exact path="/"element={<Textform showAlert={showAlert} heading= "Enter the text" mode={mode}/>}/>   </Routes>*/}
+    {/*</Router>*/}
+   
    
    
     
